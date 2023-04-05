@@ -135,26 +135,12 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
 </table>
 
 ## Scenariusz użycia produktu
-<!-- Opowieści w języku naturalnym o wykorzystaniu powstającego systemu w
-docelowym kontekście przez użytkownika w celu rozwiązania jego problemów
-- Opisuje pracę z systemem z punktu widzenia użytkownika
-- Obejmuje wykorzystanie wielu funkcji systemu w logicznym ciągu dającym
-realną wartość użytkownikowi – rozwiązującą jego problem
-Dla czytelności w opisie scenariusza można wyróżnić:
-- role użytkowników
-- dane wejściowe i wyjściowe
-- kroki scenariusza
-- wykorzystywane usługi systemu
-- Powstają poprzez wywiady z użytkownikami lub techniką „burzy mózgów”,
-gdy użytkownik nie jest dostępny
-- Powinny być zweryfikowane i zatwierdzone przez użytkownika
-- Dla danego produktu może być wiele scenariuszy użycia
-- Scenariusze stanowią podstawę identyfikacji cech produktu -->
-<!-- opowieść w języku naturalnym o wykorzystaniu powstającego produktu w docelowym kontekście
-przez użytkowników zamodelowanych przez persony w celu rozwiązania ich problemów, obejmuje
-wykorzystanie wielu funkcji systemu/aplikacji w logicznym ciągu dającym realną wartość
-użytkownikom, mogą być 2-3 scenariusze -->
 
+<p>Paweł pracuje w Katedrze Metrologii i Optoelektroniki na Politechnice Gdańskiej i zajmuje się wykonywaniem pomiarów służących diagnostyce obiektów technicznych za pomocą metod elektrycznych i fotonicznych.</p>
+<p>Paweł do wprowadzania nowo wykonanych pomiarów zawsze wykorzystywał formularze Google'a. Dane z formularza konwertował następnie do arkusza Excel, gdzie mógł analizować dane za pomocą dostępnych w tym programie funkcji. Dodatkowo, jeśli chciał się wymienić pomiarami z wpółpracownikami, wszystkie pliki wysyłał drogą mail'ową.</p>
+<p> W celu usprawnienia pracy, Paweł otrzymał od przełożonego dostęp do wielofunkcyjnej bazy danych TERMINAL. Ucieszony z nowego oprogramowania wpisał w pasek URL przeglądarki Chrome adres podany przez szefa. Następnie zalogował się otrzymanym loginem i hasłem a jego oczom okazał się główny interfejs graficzny aplikacji. Szybko znalazł opcję wprowadzenia nowych pomiarów do systemu. Po wybraniu tej opcji aplikacja zażądała od niego wyboru jednego z projektów do których miał dostęp. Paweł wybrał więc interesujący go projekt, po czym wprowadził swoje pomiary do wyświetlonej listy parametrów. Ku jego zdziwieniu, kiedy chciał zaakceptować wpisane dane, przy jednym z pól pomiarowych pojawił się komunikat o złej wartości podanej liczby. Stwierdził, że faktycznie źle przepisał swój pomiar jednego z czynników który przyjmnuje tylko wartości od 0 do 1. Poprawił więc wartość i zaakceptował dane.</p>
+<p>Po krótkiej przerwie na kawę, Paweł usiadł do analizy projektu nad którym pracuje. Kliknał więc w TERMINAL'u opcję analizy, wybrał projekt, a system wyświetlił mu listę pomiarów, gdzie każdy pomiar oprócz swoich podstawowych parametrów zawierał takie informacje jak imię i nazwisko badacza, data wykonania oraz krótki opis od autora. Paweł spędził około godzinę na analizowaniu danych, wykorzystując wachlarz możliwości udostępniany przez system, a mianowicie wszelakie funkcje agregujące, grupowanie, sortowanie oraz wizualizacje za pomocą wykresów. Następnie Paweł sporządził raport z wyciągniętymi wnioskami i wysłał go przełożonemu.</p>
+<p>Zadowolony z owocnej pracy stwierdził, że korzystając ze starego sposobu, tę samę pracę wykonałby w conajmniej półtorej godziny. Ponadto, korzystanie z wielofunkcyjnej bazy danych TERMINAL okazało się o wiele wygodniejsze niż w przypadku złączenia formularzy Googl'a, Excela oraz mail'a.</p>
 
 ## Backlog produktu
 
