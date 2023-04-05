@@ -166,7 +166,7 @@ Dla skali priorytetów została zastosowana skala [MoSCoW](https://en.wikipedia.
 
 List elementów w backlogu produktu posortowana jest po priorytecie oraz pogrupowana po epikach.
 
-<!-- TODO: Zdjęcie backlogu -->
+<img width="364" alt="image" src="https://user-images.githubusercontent.com/72215548/230175890-08015654-b369-4524-befc-ce00193eaefa.png">
 
 ## Kryteria akceptacji
 
