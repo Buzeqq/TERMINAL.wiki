@@ -35,7 +35,7 @@
 </div>
 
 
-### Spis treści
+## Spis treści
 1. [Cel dokumentu i jego zakres](#cel-dokumentu-i-jego-zakres)
 2. [Opis projektu i produktu](#opis-projektu-i-produktu)
 3. [Interesariusze i produkty](#interesariusze-i-użytkownicy)
@@ -48,11 +48,11 @@
 6. [Współdzielenie dokumentów i kodu](#współdzielenie-dokumentów-i-kodu)
 7. [Narzędzia](#narzędzia)
 
-# Cel dokumentu i jego zakres
+## Cel dokumentu i jego zakres
 
 Celem dokumentu jest przedstawienie organizacji i infrastruktury projektu. Infrastruktura projektu obejmuje organizację pracy zespołu, komunikację, spotkania, wymianę dokumentów i kodu ze szczególnym uwzględnieniem narzędzi wspomagających.
 
-# Opis projektu i produktu
+## Opis projektu i produktu
 
 Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-badawczym ma rozwiązać problemy naukowców związanych z rynkiem elektroniki. Ma służyć jako bezpieczne środowisko do przechowywania, przeglądania i zarządzania historycznymi danymi oraz udostępniać przyjazny dla użytkownika interfejs. Produkt docelowy ma również udostępniać możliwość eksportowania danych do plików w formacie csv i xlsx.
 Interesariuszami projektu i produktu są promotor, konsultant oraz prowadzący przedmiot RPI, a przede wszystkim badacze, którzy będą na co dzień korzystać z tej bazy danych. Jedynym ograniczeniem realizacji projektu jest liczebność zespołu - 3 osoby, gdyż interesariusze wykazują sporą elastyczność w związku z wyborem technologii.
@@ -62,23 +62,23 @@ Ostateczny termin oddania produktu to czas składania prac inżynierskich na Pol
 - Projekt i implementacja usługi front-end
 - Testy
 
-# Interesariusze i użytkownicy
-## Promotor — dr hab. inż. Robert Bogdanowicz
+## Interesariusze i użytkownicy
+### Promotor — dr hab. inż. Robert Bogdanowicz
 Zleceniodawca projektu, osoba nadzorująca zespołem badawczym. Promotor oczekuje, że po zakończeniu projektu, produkt będzie mógł być utrzymywany przez osobę niezwiązaną w realizację projektu.
 
-## Konsultant — dr hab. inż. Agnieszka Landowska
+### Konsultant — dr hab. inż. Agnieszka Landowska
 Konsultant, wsparcie projektu od strony informatycznej. Stanowi wspólne medium komunikacyjne pomiędzy grupą informatyków realizujących projekt a promotorem i zespołem badawczym.
 
-## Prowadzący przedmiot RPI — dr inż. Jakub Miler
+### Prowadzący przedmiot RPI — dr inż. Jakub Miler
 Wymaga prowadzenia dokumentacji projektu zgodnej z wymaganiami przedmiotu RPI oraz stosowania metodyk prezentowanych na tym przedmiocie.
 
-## Zespół badawczy korzystający z laboratorium
+### Zespół badawczy korzystający z laboratorium
 Zespół badawczy korzystających z wielofunkcyjnej bazy danych. Liczebność około 15 osób. Badaczom przypisane zostaną poszczególne uprawnienia względem pełnionych ról. Oczekują od produktu takich możliwości jak:
 - import nowych pomiarów do bazy danych,
 - przeglądanie historycznych pomiarów z opcjami filtrowania i sortowania na podstawie ich atrybutów,
 - export danych do plików z rozszerzeniem csv lub xlsx.
 
-# Zespół
+## Zespół
 
 <table>
   <tbody>
@@ -115,14 +115,14 @@ Zespół badawczy korzystających z wielofunkcyjnej bazy danych. Liczebność ok
   </tbody>
 </table>
 
-# Komunikacja w zespole i z interesariuszami
+## Komunikacja w zespole i z interesariuszami
 - Spotkania zdalne z promotorem co dwa tygodnie realizowane przez aplikację Discord, na przeznaczonym do tego kanale utworzonym przez promotora projektu. 
 - Regularna komunikacja tekstowa na kanale Discord z zespołem badawczym oraz promotorem. 
 - Ustalanie zadań odbywa się na podczas spotkań i zapisywane są one z wykorzystaniem GitHub Projects. 
 - Bezpośrednia komunikacja pomiędzy zespołem deweloperskim odbywa się przez chat w aplikacji Discord.
 - Spotkania z prowadzącym projekt z Realizacji Projektu Informatycznego co 2 tygodnie, na uczelni w wyznaczonych godzinach na zajęcia projektowe (czwartki 11:45)
 
-# Współdzielenie dokumentów i kodu
+## Współdzielenie dokumentów i kodu
 Narzędzie do wersjonowania i współdzielenia kodu: GitHub
 - Administrator: Miłosz Chojnacki
 - Dostęp przez konsolę użytkownika, przeglądarkę lub aplikację GitHub Desktop
@@ -138,7 +138,7 @@ Współdzielenie dokumentów: GitHub Wiki
 
 [Github](https://github.com/Buzeqq/TERMINAL)
 
-# Narzędzia
+## Narzędzia
 - GitHub
 - GitHub Projects
 - GitHub Wiki
