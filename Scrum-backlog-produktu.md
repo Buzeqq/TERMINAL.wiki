@@ -2,7 +2,7 @@
 
 # Realizacja Projektu Informatycznego 2022/2023
 
-## Organizacja i infrastruktura projektu
+## Scrum: Backlog produktu
 
 <table>
   <thead>
@@ -31,6 +31,8 @@
     </tr>
   </tbody>
 </table>
+
+<!-- https://user-images.githubusercontent.com/72215548/230177570-41761d01-35ab-4381-8016-c0a3667b6d59.svg -->
 
 </div>
 
@@ -156,10 +158,13 @@ List elementów w backlogu produktu posortowana jest po priorytecie oraz pogrupo
 
 ## Kryteria akceptacji
 
-<img width="509" alt="image" src="https://user-images.githubusercontent.com/72215548/230176350-9ab971b1-dd04-4d86-9797-6a74d12cb561.png">
-<img width="508" alt="image" src="https://user-images.githubusercontent.com/72215548/230176570-26ccedf4-572f-41f1-9a88-812e5921e2ca.png">
-<img width="511" alt="image" src="https://user-images.githubusercontent.com/72215548/230176729-136ea75a-18dc-4bae-961b-41a90f07a72d.png">
-<img width="509" alt="image" src="https://user-images.githubusercontent.com/72215548/230176820-66a01248-faab-4f4b-9e64-f1d1629b360c.png">
+<img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176350-9ab971b1-dd04-4d86-9797-6a74d12cb561.png">
+
+<img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176570-26ccedf4-572f-41f1-9a88-812e5921e2ca.png">
+
+<img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176729-136ea75a-18dc-4bae-961b-41a90f07a72d.png">
+
+<img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176820-66a01248-faab-4f4b-9e64-f1d1629b360c.png">
 
 ## Definicja ukończenia
 
