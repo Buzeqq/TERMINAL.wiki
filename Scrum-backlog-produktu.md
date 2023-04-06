@@ -166,6 +166,8 @@ List elementów w backlogu produktu posortowana jest po priorytecie oraz pogrupo
 
 <img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176820-66a01248-faab-4f4b-9e64-f1d1629b360c.png">
 
+TODO: Definicje ukończenia dla zadań
+
 ## Definicja ukończenia
 
 Produkt uznajemy za gotowy, gdy:
