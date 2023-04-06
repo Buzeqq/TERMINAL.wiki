@@ -97,7 +97,7 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
 <table>
     <tr>
         <th>Imię i nazwisko</th>
-        <td></td>
+        <td>Paweł</td>
     </tr>
     <tr>
         <th>Rola</th>
