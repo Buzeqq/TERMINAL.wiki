@@ -64,7 +64,7 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
     </tr>
     <tr>
         <th>Zaawansowanie w korzystaniu z IT</th>
-        <td>Umiejętność korzystania z przeglądarki i akruszów kalkulacyjnych</td>
+        <td>Umiejętność korzystania z przeglądarki i arkuszów kalkulacyjnych</td>
     </tr>
     <tr>
         <th>Korzysta z</th>
@@ -85,7 +85,7 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
         <td>
           <ul>
             <li>Interfejs w języku angielskim</li>
-            <li>Umożliwić uwierzytelnienie każdego członka laboratorium w systemie i w zależności od przydzilonej roli umożliwiać operacje na danych pomiarowych</li>
+            <li>Umożliwić uwierzytelnienie każdego członka laboratorium w systemie i w zależności od przydzielonej roli umożliwiać operacje na danych pomiarowych</li>
             <li>Intuicyjne i proste wprowadzanie/modyfikowanie/usuwanie danych pomiarowych</li>
           </ul>
         </td>
@@ -118,8 +118,8 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
           <ul>
             <li>Brak dostępu do poprzednich ustawień urządzeń pomiarowych</li>
             <li>Problematyczne oznaczenia próbek laboratoryjnych</li>
-            <li>Utrudniony dostęp offline - wymaga dodatkowego zarządania danymi</li>
-            <li>Utrudnione filrtowanie i sotrowanie danych</li>
+            <li>Utrudniony dostęp offline — wymaga dodatkowego zarządzania danymi</li>
+            <li>Utrudnione filtrowanie i sortowanie danych</li>
           </ul>
         </td>
     </tr>
@@ -139,10 +139,10 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
 ## Scenariusz użycia produktu
 
 <p>Paweł pracuje w Katedrze Metrologii i Optoelektroniki na Politechnice Gdańskiej i zajmuje się wykonywaniem pomiarów służących diagnostyce obiektów technicznych za pomocą metod elektrycznych i fotonicznych.</p>
-<p>Paweł do wprowadzania nowo wykonanych pomiarów zawsze wykorzystywał formularze Google'a. Dane z formularza konwertował następnie do arkusza Excel, gdzie mógł analizować dane za pomocą dostępnych w tym programie funkcji. Dodatkowo, jeśli chciał się wymienić pomiarami z wpółpracownikami, wszystkie pliki wysyłał drogą mail'ową.</p>
-<p> W celu usprawnienia pracy, Paweł otrzymał od przełożonego dostęp do wielofunkcyjnej bazy danych TERMINAL. Ucieszony z nowego oprogramowania wpisał w pasek URL przeglądarki Chrome adres podany przez szefa. Następnie zalogował się otrzymanym loginem i hasłem a jego oczom okazał się główny interfejs graficzny aplikacji. Szybko znalazł opcję wprowadzenia nowych pomiarów do systemu. Po wybraniu tej opcji aplikacja zażądała od niego wyboru jednego z projektów do których miał dostęp. Paweł wybrał więc interesujący go projekt, po czym wprowadził swoje pomiary do wyświetlonej listy parametrów. Ku jego zdziwieniu, kiedy chciał zaakceptować wpisane dane, przy jednym z pól pomiarowych pojawił się komunikat o złej wartości podanej liczby. Stwierdził, że faktycznie źle przepisał swój pomiar jednego z czynników który przyjmnuje tylko wartości od 0 do 1. Poprawił więc wartość i zaakceptował dane.</p>
-<p>Po krótkiej przerwie na kawę, Paweł usiadł do analizy projektu nad którym pracuje. Kliknał więc w TERMINAL'u opcję analizy, wybrał projekt, a system wyświetlił mu listę pomiarów, gdzie każdy pomiar oprócz swoich podstawowych parametrów zawierał takie informacje jak imię i nazwisko badacza, data wykonania oraz krótki opis od autora. Paweł spędził około godzinę na analizowaniu danych, wykorzystując wachlarz możliwości udostępniany przez system, a mianowicie wszelakie funkcje agregujące, grupowanie, sortowanie oraz wizualizacje za pomocą wykresów. Następnie Paweł sporządził raport z wyciągniętymi wnioskami i wysłał go przełożonemu.</p>
-<p>Zadowolony z owocnej pracy stwierdził, że korzystając ze starego sposobu, tę samę pracę wykonałby w conajmniej półtorej godziny. Ponadto, korzystanie z wielofunkcyjnej bazy danych TERMINAL okazało się o wiele wygodniejsze niż w przypadku złączenia formularzy Googl'a, Excela oraz mail'a.</p>
+<p>Paweł do wprowadzania nowo wykonanych pomiarów zawsze wykorzystywał formularze Google'a. Dane z formularza konwertował następnie do arkusza Excel, gdzie mógł analizować dane za pomocą dostępnych w tym programie funkcji. Dodatkowo, jeśli chciał się wymienić pomiarami ze współpracownikami, wszystkie pliki wysyłał drogą mail'ową.</p>
+<p> W celu usprawnienia pracy, Paweł otrzymał od przełożonego dostęp do wielofunkcyjnej bazy danych TERMINAL. Ucieszony z nowego oprogramowania wpisał w pasek URL przeglądarki Chrome adres podany przez szefa. Następnie zalogował się otrzymanym loginem i hasłem, a jego oczom okazał się główny interfejs graficzny aplikacji. Szybko znalazł opcję wprowadzenia nowych pomiarów do systemu. Po wybraniu tej opcji aplikacja zażądała od niego wyboru jednego z projektów, do których miał dostęp. Paweł wybrał więc interesujący go projekt, po czym wprowadził swoje pomiary do wyświetlonej listy parametrów. Ku jego zdziwieniu, kiedy chciał zaakceptować wpisane dane, przy jednym z pól pomiarowych pojawił się komunikat o złej wartości podanej liczby. Stwierdził, że faktycznie źle przepisał pomiar jednego z czynników, który przyjmuje tylko wartości od 0 do 1. Poprawił więc wartość i zaakceptował dane.</p>
+<p>Po krótkiej przerwie na kawę, Paweł usiadł do analizy projektu, nad którym pracuje. Kliknął więc w TERMINAL-u opcję analizy, wybrał projekt, a system wyświetlił mu listę pomiarów, gdzie każdy pomiar oprócz swoich podstawowych parametrów zawierał takie informacje jak imię i nazwisko badacza, data wykonania oraz krótki opis od autora. Paweł spędził około godziny na analizowaniu danych, wykorzystując wachlarz możliwości udostępniany przez system, a mianowicie wszelakie funkcje agregujące, grupowanie, sortowanie oraz wizualizacje za pomocą wykresów. Następnie Paweł sporządził raport z wyciągniętymi wnioskami i wysłał go przełożonemu.</p>
+<p>Zadowolony z owocnej pracy stwierdził, że korzystając ze starego sposobu, tę samą pracę wykonałby w co najmniej półtorej godziny. Ponadto korzystanie z wielofunkcyjnej bazy danych TERMINAL okazało się o wiele wygodniejsze niż w przypadku złączenia formularzy Googla, Excela oraz maila.</p>
 
 ## Backlog produktu
 
@@ -166,9 +166,16 @@ List elementów w backlogu produktu posortowana jest po priorytecie oraz pogrupo
 
 <img width="510" alt="image" src="https://user-images.githubusercontent.com/72215548/230176820-66a01248-faab-4f4b-9e64-f1d1629b360c.png">
 
-TODO: Definicje ukończenia dla zadań
-
 ## Definicja ukończenia
+
+Element backlogu uznajemy za gotowy, gdy:
+- Napisano kod,
+- Napisano testy,
+- Kod przetestowano i poprawiono błędy,
+- Wykonano testy integracyjne z Przyrostem,
+- Kod i testy umieszczono w repozytorium,
+- Wszystkie zmiany w kodzie zostały rozpatrzone w code review,
+- Zaktualizowano backlog produktu.
 
 Produkt uznajemy za gotowy, gdy:
  - [ ] Zostały zaimplementowane wszystkie funkcjonalności, które zostały zdefiniowane w backlogu produktu,
