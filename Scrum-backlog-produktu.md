@@ -178,7 +178,7 @@ Element backlogu uznajemy za gotowy, gdy:
 - Zaktualizowano backlog produktu.
 
 Produkt uznajemy za gotowy, gdy:
- - [ ] Zostały zaimplementowane wszystkie funkcjonalności, które zostały zdefiniowane w backlogu produktu,
+ - [ ] Zostały zaimplementowane najważniejsze funkcjonalności, które zostały zdefiniowane w backlogu produktu,
  - [ ] Produkt został przetestowany przez użytkowników i spełnia wszystkie wymagania,
  - [ ] Produkt został przetestowany przez zespół laboratoryjny i spełnia jego oczekiwania,
  - [ ] Istniejące dane zostały przeniesione do nowego systemu,
