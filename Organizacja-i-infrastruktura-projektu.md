@@ -78,6 +78,9 @@ Zespół badawczy korzystających z wielofunkcyjnej bazy danych. Liczebność ok
 - przeglądanie historycznych pomiarów z opcjami filtrowania i sortowania na podstawie ich atrybutów,
 - export danych do plików z rozszerzeniem csv lub xlsx.
 
+### Zespół korzystający z danych
+Poprawność danych, wiarygodność
+
 ## Zespół
 
 <table>
