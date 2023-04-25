@@ -83,9 +83,11 @@ Zaproponowanie wykorzystania takich technologii, które pozwolą stworzyć syste
 
 ## Backlog sprintu
 
-
+![backlog_sprintu](https://user-images.githubusercontent.com/70316661/234411707-6522ff19-96b5-4e65-851b-8a72bb61c467.png)
 
 ## Kryteria akceptacji
+![kryteria_akceptacji_backend](https://user-images.githubusercontent.com/70316661/234411738-8dd042b7-134e-45af-9ee8-422b1fbe6318.png)
+![kryteria_akceptacji_frontend](https://user-images.githubusercontent.com/70316661/234411791-f3839fd3-5cb4-4a53-b9a6-920c84848041.png)
 
 Element backlogu sprintu uznajemy za gotowy, gdy:
 - Przeprowadzono odpowiedni research technologii,
