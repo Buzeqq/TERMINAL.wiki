@@ -51,6 +51,8 @@ Wielofunkcyjna baza danych do gromadzenia informacji w laboratorium naukowo-bada
 ## Oszacowanie rozmiaru backlogu produktu
 
 Do oszacowania rozmiaru backlogu wykorzystaliśmy metodę Planning Poker.
+![image](https://user-images.githubusercontent.com/70316661/234412221-3ea5aa9e-2ce4-4795-a27c-f477f8ce93cc.png)
+
 
 ## Założenia i dobór zakresu sprintu
 
@@ -83,10 +85,10 @@ Zaproponowanie wykorzystania takich technologii, które pozwolą stworzyć syste
 
 ## Backlog sprintu
 
-![backlog_sprintu](https://user-images.githubusercontent.com/70316661/234411707-6522ff19-96b5-4e65-851b-8a72bb61c467.png)
+![image](https://user-images.githubusercontent.com/70316661/234412029-8e3010bf-1c78-45dd-9139-fe116d035fa3.png)
 
 ## Kryteria akceptacji
-![kryteria_akceptacji_backend](https://user-images.githubusercontent.com/70316661/234411738-8dd042b7-134e-45af-9ee8-422b1fbe6318.png)
+![image](https://user-images.githubusercontent.com/70316661/234411941-7afd8886-9b23-4362-9a3c-2a3f75a8c26a.png)
 ![kryteria_akceptacji_frontend](https://user-images.githubusercontent.com/70316661/234411791-f3839fd3-5cb4-4a53-b9a6-920c84848041.png)
 
 Element backlogu sprintu uznajemy za gotowy, gdy:
