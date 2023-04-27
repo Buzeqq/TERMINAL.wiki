@@ -19,6 +19,7 @@
     <tr>
       <td align="center" colspan="2"><img src="https://user-images.githubusercontent.com/46223928/229259166-1ce9f748-09c8-43f7-869c-b083d848f624.svg" alt="TERMINAL Logo" width="320" height="294"></td>
     </tr>
+    <!-- czarne logo https://user-images.githubusercontent.com/72215548/230177570-41761d01-35ab-4381-8016-c0a3667b6d59.svg -->
     <tr>
       <td>
         Realizatorzy
