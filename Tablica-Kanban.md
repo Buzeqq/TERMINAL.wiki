@@ -2,7 +2,7 @@
 
 # Realizacja Projektu Informatycznego 2022/2023
 
-## Backlog sprintu
+## Tablica Kanban
 
 <table>
   <thead>
